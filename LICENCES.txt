@@ -1,0 +1,17 @@
+Mini Transport, version pour iPhone
+===================================
+Jeu, code, dessins, sons et cartes : Jean de Malet. Cette version est tirée de Mini Transport pour Android ; ses règles et son code sont inchangés.
+Tous droits réservés à l'auteur : demande-lui avant de la partager ou de la publier.
+
+Éléments de tiers
+-----------------
+Filament 1.70 (moteur 3D) : Google, licence Apache 2.0, https://github.com/google/filament
+  Modification : ajout d'un type manquant dans filament.js.
+Kotlin et kotlinx.serialization : JetBrains, licence Apache 2.0, https://github.com/JetBrains/kotlin
+Lexend (police) : The Lexend Project Authors, licence SIL Open Font 1.1, https://github.com/googlefonts/lexend
+  Modification : police réduite aux lettres latines.
+Rives relevées sur ESA WorldCover 2021 : (c) ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021)
+  processed by ESA WorldCover consortium, CC BY 4.0.
+
+Texte de la licence Apache 2.0 : https://www.apache.org/licenses/LICENSE-2.0
+Texte de la licence SIL Open Font 1.1 : https://openfontlicense.org
